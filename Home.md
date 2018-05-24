@@ -1,6 +1,6 @@
 # Isla Bot
-[Config]() <br>
-[Terminal]()
+[Config](https://github.com/midymyth/isla-discordbot/wiki/Config) <br>
+[Terminal](https://github.com/midymyth/isla-discordbot/wiki/Terminal)
 
 ***
 
