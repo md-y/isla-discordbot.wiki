@@ -1,5 +1,5 @@
 # Terminal
-Terminal commands can be added by modifying the "line" event [callback function](https://github.com/midymyth/isla-discordbot/blob/0ad127dadabb499ced8badc0def13eda11bede79/index.js#L103).
+Terminal commands can be added by modifying the "line" event [callback function](https://github.com/md-y/isla-discordbot/blob/master/js/terminal.js).
 ***
 Example Commands: <br>
 `exit` `stop` `end` - Stops the current process. <br>
