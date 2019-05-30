@@ -18,5 +18,6 @@ When aliases are being called from the Discord client, additional arguments will
 ### Settings
 Some commands use settings from the settings object.
 * "mangadex": [username, password] for a MangaDex account. The bot logs in persistently with these credentials. Required for searches, but optional otherwise.
+* "saucenao": API Key 
 ### What's config-override.json?
 In _gitignore_ and _index.js_, a file named "config-override.json" is referenced. This file is always loaded in place of the regular "config.json." This can be useful when using multiple configs, or hiding the bot token.
